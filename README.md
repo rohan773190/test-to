@@ -1,5 +1,21 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Features
+
+### Chinese Reference Sheet Generator
+
+A printable A4 reference sheet generator for Chinese language learners. Features include:
+
+- **Print-friendly output**: Optimized for A4 portrait printing
+- **Stroke order diagrams**: Static stroke-by-stroke frames using Hanzi Writer
+- **Dictionary integration**: Automatic fetching of meanings and pinyin from CC-CEDICT
+- **Black & white only**: Designed to save ink with solid black for previous strokes and dashed black for current stroke
+- **Customizable settings**: Adjust font size, glyph size, thumbnail size, and grid display
+- **Multi-character support**: Handles both standalone characters and multi-character phrases
+- **Tone marks**: Displays pinyin with proper tone diacritics
+
+Access the generator at `/chinese-sheet`
+
 ## Getting Started
 
 First, run the development server:
